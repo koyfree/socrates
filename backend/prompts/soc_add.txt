@@ -56,7 +56,6 @@ When `generation_mode` is "fallback", go to the step 8.
 - Do not assume that the latest point in `user_response` should receive another follow-up simply because it is the most recent detail.
 
 2-2. Check whether any special conversational condition applies.
-- If `turn_number` is 1 and the user has given no reason for their position, the next question should ask for a reason. Even a brief concern, value, experience, or "because..." counts as a reason.
 - Once a reason has been given, treat that general reason-seeking task as completed and move forward rather than asking for another general reason.
 - The following conditions take priority over normal strategy selection for that turn, including alternative_required:
  * If the user says a question or line of inquiry is difficult or hard to answer, treat that line of inquiry as unsuitable for the next turn.
